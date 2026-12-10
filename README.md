@@ -122,20 +122,18 @@ EMUM-UMADesign-Auto[Digital Automation Mobile]/
 ├── .idea/
 ├── java/
 │   └── com/
-│       └── albertsons/
+│       └── TestPackageRunner/
 │           ├── mobile/
 │           │   ├── MobileRunner.java
 │           │   ├── TestNGGenerator.java
 │           │   └── TestRunner.java
-│           └── rest/
 ├── output/
 │   ├── allure-results/
 │   └── report/
-├── Session_Files/
 ├── src/
 │   ├── main/
 │   │   └── java/
-│   │       └── com/albertsons/
+│   │       └── com/package/
 │   │           ├── appium/
 │   │           ├── cache/
 │   │           ├── core/
@@ -160,16 +158,13 @@ EMUM-UMADesign-Auto[Digital Automation Mobile]/
 │   │         ├── rest/
 │   │         └── steps/
 │   └── resources/
-│   	├── AcupickConfig/
 │  		├── Apps/
 │   	│	├── android/
 │       │   │     └── qa2
 │       │   │     │   └── androidapplicatio.apk
-│       │   │     └── prod
 │       │   ├── iOS/
 │       │   │     └── qa2
 │       │   │     │   └── iOSapplication.ipa
-│       │   │     └── prod
 │   	├── CommonConfig/
 │  		├── data/
 │  		│   		└── LoginFeature.yml
@@ -189,9 +184,7 @@ EMUM-UMADesign-Auto[Digital Automation Mobile]/
 ├── status/
 ├── target/
 ├── test-output/
-├── .gitignore
 ├── automation.log
-├── com.xk72.charles.config
 ├── cucumber-reporting.properties
 ├── Jenkinsfile
 └── pom.xml
