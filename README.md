@@ -1,9 +1,8 @@
 # AppiumAutomation-iOS-Android
-# Digital Automation Mobile Framework
 
 ## Overview
 
-The **Digital Automation Mobile Framework** enables the execution of mobile automation tests across real devices, emulators.
+The **Automation Mobile Framework** enables the execution of mobile automation tests across real devices, emulators.
 It is designed for flexibility, supporting customizable configurations for multiple devices & test groups.
 ---
 
