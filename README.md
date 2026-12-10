@@ -59,7 +59,6 @@ The mobile app to be tested must be placed in the following structured paths, ba
 | Android  | `src/test/resources/Apps/android/qa2` |
 | iOS      | `src/test/resources/Apps/iOS/qa2`     |
 
-   * Replace qa2 with qa, prod, etc., as needed.
    * App filename and capability reference should align with what your framework expects.
 
 # 📄 Data Dependency
